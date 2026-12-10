@@ -1,0 +1,10 @@
+simtandem
+Copyright 2026 Levi Nelson
+
+This product is licensed under the Apache License, Version 2.0.
+
+simtandem works alongside SimAgentation (https://github.com/lcandy2/sim-agentation),
+which is licensed under the Apache License, Version 2.0. simtandem wraps
+SimAgentation's MCP tools over its HTTP and websocket APIs and does not bundle
+SimAgentation code. If code from SimAgentation is later adapted into this
+repository, its copyright and license notices will be kept and listed here.
