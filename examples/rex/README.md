@@ -17,7 +17,7 @@ window over a placeholder terminal pane. rexweb needs macOS 14 or newer, the
 │  simtandem serve (logs)       │  localhost:38470              │
 ├───────────────────────────────┴───────────────────────────────┤
 │ pane 3: coding agent (mcp client configured for simtandem)    │
-└─────────────────────────────────────────────────────────────┘
+└──────────────────────────────────────────────────────────────┘
 ```
 
 The browser pane is its own pane. rexweb cannot draw on top of the pane that
